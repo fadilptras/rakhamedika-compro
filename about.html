@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami - PT RAKHA NUSANTARA MEDIKA</title>
+    <link rel="icon" href="asset/logo.png" type="image/png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <div class="whatsapp-container">
+      <div class="whatsapp-tooltip">
+        Hai, ada yang bisa dibantu?
+      </div>
+      <a href="https://wa.me/628119722381" class="whatsapp-fab" target="_blank">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <nav class="fixed top-10 left-0 right-0 z-50 px-4">
+      <div class="max-w-4xl mx-auto bg-gradient-to-r from-blue-50 to-blue-100 rounded-xl shadow-md px-4 py-2 md:px-6 md:py-3 border border-blue-100">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center space-x-2 md:space-x-4">
+            <a href="#" class="flex-shrink-0">
+              <img src="asset/logo.png" alt="Logo" class="h-5 md:h-6 w-auto">
+            </a>
+            <span class="text-sm md:text-base font-semibold text-blue-800 whitespace-nowrap">
+              PT RAKHA NUSANTARA MEDIKA
+            </span>
+          </div>
+
+          <div class="hidden md:flex items-center space-x-4 text-xs md:text-sm font-medium text-gray-700">
+            <a href="index.html" class="flex items-center gap-1 hover:text-blue-600 transition whitespace-nowrap">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"></path></svg>
+              <span>Beranda</span>
+            </a>
+            <a href="#" class="hover:text-blue-600 transition whitespace-nowrap">Tentang Kami</a>
+            
+            <div class="relative">
+              <button id="product-dropdown-button" class="flex items-center gap-1 hover:text-blue-600 transition whitespace-nowrap">
+                <span>Produk</span>
+                <svg class="w-4 h-4 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+              </button>
+              
+              <div id="product-dropdown-menu" 
+                  class="hidden absolute top-full left-1/2 -translate-x-1/2 mt-2 w-48 bg-white rounded-lg shadow-xl p-2 z-10
+                          transform transition-all duration-300 ease-in-out">
+                
+                <a href="product.html" class="block w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700 rounded-md">Produk Lengkap</a>
+                
+                <div class="my-1 h-px bg-gray-200"></div>
+                <a href="https://e-katalog.lkpp.go.id/id/search/produk/fasilitas-kesehatan-sektoral-kemenkes/686?q=rakhamed%2B&commodityId=686&order=relevance&limit=12&offset=2" target="_blank" class="block w-full text-left px-4 py-2 text-sm text-blue-600 font-semibold hover:bg-blue-50 rounded-md">E-Katalog</a>
+
+              </div>
+            </div>
+
+            <a href="#sertifikasi-legalitas" class="hover:text-blue-600 transition whitespace-nowrap">Sertifikasi</a>
+            <a href="#footer" class="hover:text-blue-600 transition whitespace-nowrap">Kontak</a>
+          </div>
+
+          <button id="mobile-menu-button" class="md:hidden text-gray-700 focus:outline-none">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden max-w-4xl mx-auto bg-white rounded-lg shadow-lg mt-2 p-2 space-y-1 text-sm">
+        <a href="#" class="block text-gray-700 hover:bg-gray-100 p-2 rounded">Beranda</a>
+        <a href="#about" class="block text-gray-700 hover:bg-gray-100 p-2 rounded">Tentang Kami</a>
+        
+        <!-- Produk Dropdown Mobile -->
+        <div>
+          <button id="mobile-product-dropdown-btn" class="w-full flex justify-between items-center text-gray-700 hover:bg-gray-100 p-2 rounded focus:outline-none">
+            Produk
+            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+          <div id="mobile-product-dropdown-menu" class="hidden pl-4">
+            <a href="product.html" class="block text-gray-700 hover:bg-blue-50 p-2 rounded">Produk Lengkap</a>
+            <a href="https://e-katalog.lkpp.go.id/id/search/produk/fasilitas-kesehatan-sektoral-kemenkes/686?q=rakhamed%2B&commodityId=686&order=relevance&limit=12&offset=2" target="_blank" class="block text-blue-600 hover:bg-blue-50 p-2 rounded">E-Katalog</a>
+          </div>
+        </div>
+
+      
+        <a href="#sertifikasi" class="block text-gray-700 hover:bg-gray-100 p-2 rounded">Sertifikasi</a>
+        <a href="#footer" class="block text-gray-700 hover:bg-gray-100 p-2 rounded">Kontak</a>
+
+        
+  </nav>
+
+  <section class="relative w-full h-[350px] overflow-hidden">
+      <img src="asset/footagedepan.png" class="absolute inset-0 w-full h-full object-cover object-center" alt="Hero Image">
+      <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
+          <div class="text-center px-4">
+              <h1 class="text-4xl md:text-6xl font-bold text-white mb-4 drop-shadow-lg">
+                  Tentang Kami
+              </h1>
+          </div>
+      </div>
+  </section>
+
+<!-- About Us Section -->
+<section class="py-24 bg-white">
+    <div class="container mx-auto px-8 md:px-16">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4 text-blue-800">Tentang Rakha Nusantara Medika</h2>
+            <div class="section-divider mb-6"></div>
+            <p class="text-xl text-blue-950 max-w-2xl mx-auto">
+                Komitmen kami terhadap inovasi dan kualitas dalam bidang kesehatan
+            </p>
+        </div>
+
+        <div class="prose prose-lg leading-relaxed max-w-3xl mx-auto text-blue-950">
+            <p class="text-justify">
+                PT. Rakha Nusantara Medika, "RAKHA" berasal dari singkatan "Rezeki Agung Kunto Himawan Abadi", didirikan tahun 2024 dengan tekad menghadirkan solusi kesehatan berkualitas tinggi yang mampu menjangkau seluruh wilayah Nusantara.
+            </p>
+            <br>
+            <p class="text-justify">
+                PT. Rakha Nusantara Medika bergerak di bidang perdagangan umum, alat kesehatan, serta peralatan dan perlengkapan medis lainnya. Sebagai perusahaan yang lahir di tengah dinamika era globalisasi, PT. Rakha Nusantara Medika hadir bukan hanya sebagai pelaku usaha, melainkan sebagai principal dan distributor resmi yang berkomitmen memberikan solusi kesehatan yang inovatif dan terpercaya.
+            </p>
+            <br>
+            <p class="text-justify">
+                Dengan semangat untuk mendukung pertumbuhan dan modernisasi layanan kesehatan di Indonesia, kami menyediakan berbagai produk alat kesehatan dan perlengkapan medis berkualitas tinggi. Baik untuk institusi pemerintahan, rumah sakit, klinik, maupun fasilitas kesehatan lainnya, kami siap menjadi mitra strategis dalam pemenuhan kebutuhan medis secara menyeluruh.
+            </p>
+            <br>
+            <p class="text-justify">
+                Sebagai principal, PT. Rakha Nusantara Medika memastikan bahwa setiap produk yang kami pasarkan melalui jaringan distribusi memiliki standar mutu yang ketat, legalitas lengkap, serta dukungan teknis yang profesional. Kami juga membangun kemitraan jangka panjang dengan para distributor dan pengguna akhir untuk mewujudkan sistem distribusi yang efisien, tepat waktu, dan dapat diandalkan.
+            </p>
+            <br>
+            <p class="text-justify">
+                Kami percaya bahwa pelayanan yang unggul adalah fondasi dari kepercayaan. Oleh karena itu, PT. Rakha Nusantara Medika berkomitmen memberikan produk yang berkualitas tinggi serta pelayanan prima yang responsif, konsultatif, dan solutif kepada seluruh mitra bisnis kami.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- visi misi -->
+  <section class="w-full bg-gradient-to-r from-blue-700 to-blue-800 py-16 sm:py-20 px-4 sm:px-6 lg:px-8">
+    <div class="container mx-auto flex flex-col md:flex-row justify-center items-start text-center gap-y-10 md:gap-x-16">
+
+      <div class="w-full md:w-1/2 lg:w-2/5">
+        <h2 class="text-3xl font-bold text-white mb-4">Visi</h2>
+        <p class="text-base md:text-lg text-white leading-relaxed max-w-md mx-auto text-justify">
+          Menjadi perusahaan alat kesehatan yang terpercaya di seluruh nusantara.
+        </p>
+      </div>
+
+      <div class="w-full md:w-1/2 lg:w-2/5">
+        <h2 class="text-3xl font-bold text-white mb-4">Misi</h2>
+        <ol class="list-decimal text-base md:text-lg text-white leading-relaxed max-w-md mx-auto text-justify pl-6 space-y-2">
+          <li>Menjaga kualitas produk sehingga dapat dipercaya</li>
+          <li>Memberikan pelayanan yang terbaik</li>
+          <li>Menjalin kerja sama dengan customer dan badan kesehatan global</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+<!-- Sertifikasi -->
+<section id="sertifikasi-legalitas" class="py-12 md:py-16 bg-gray-50">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-12 md:mb-16">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4 text-blue-800">SERTIFIKASI & LEGALITAS</h2>
+      <div class="section-divider mb-6"></div>
+      <p class="text-xl text-blue-950 max-w-3xl mx-auto">
+        Bukti komitmen kami terhadap kualitas produk dan kepatuhan hukum yang berlaku.
+      </p>
+    </div>
+
+    <div class="mb-12 md:mb-16">
+      <h3 class="text-2xl md:text-3xl font-bold text-center text-blue-900 mb-8">Sertifikasi Terverifikasi</h3>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-8 md:gap-12">
+        <div class="mb-6 sm:mb-0">
+          <img src="asset/sertif/halal.jpg" alt="Sertifikat Halal" class="h-24 w-auto">
+        </div>
+        <div class="mb-6 sm:mb-0">
+          <img src="asset/sertif/kemenked.png" alt="logo kemenkes" class="w-40 h-auto">
+        </div>
+        <div>
+          <img src="asset/sertif/logo-KEMENPERIN.png" alt="Sertifikat Kemenperin" class="w-40 h-auto">
+        </div>
+      </div>
+    </div>
+
+    <div class="w-2/3 md:w-1/3 mx-auto border-t border-gray-300 mb-12 md:mb-16"></div>
+
+<!-- Dokumen Legalitas -->
+<div>
+  <h3 class="text-2xl md:text-3xl font-bold text-center text-blue-900 mb-8">Dokumen Legalitas Perusahaan</h3>
+
+  <div class="flex flex-wrap justify-center gap-4">
+
+    <div class="bg-white border border-gray-200 rounded-lg shadow-sm p-4 text-center flex flex-col items-center justify-center w-56 h-56 gap-2">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
+      </svg>
+      <h3 class="text-lg font-semibold text-blue-950 leading-tight">Sertifikat Halal</h3>
+      <p class="text-xs text-gray-500">No: MUI-UWS-15454250425</p>
+      <a href="asset/dokumen/6. KH-CV. INDO MEDIKA[1].pdf" target="_blank" rel="noopener noreferrer" class="inline-block bg-blue-700 text-white font-bold py-1 px-3 rounded-md hover:bg-blue-800 transition-colors text-xs">
+        Lihat Dokumen
+      </a>
+    </div>
+
+    <div class="bg-white border border-gray-200 rounded-lg shadow-sm p-4 text-center flex flex-col items-center justify-center w-56 h-56 gap-2">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+      </svg>
+      <h3 class="text-lg font-semibold text-blue-950 leading-tight">Sertifikat TKDN</h3>
+      <p class="text-xs text-gray-500">No: 2736/SJ-IND.8/TKDN/7/2022</p>
+      <a href="asset/dokumen/PTKDN_CV. Indo Medika_2736_33877_Juli 2022 (3)[1].pdf" target="_blank" rel="noopener noreferrer" class="inline-block bg-blue-700 text-white font-bold py-1 px-3 rounded-md hover:bg-blue-800 transition-colors text-xs">
+        Lihat Dokumen
+      </a>
+    </div>
+
+    <div class="bg-white border border-gray-200 rounded-lg shadow-sm p-4 text-center flex flex-col items-center justify-center w-56 h-56 gap-2">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M9 13h6m-3-3v6m5 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+      </svg>
+      <h3 class="text-lg font-semibold text-blue-950 leading-tight">Sertifikat AKD</h3>
+      <p class="text-xs text-gray-500">PB-UMKU: 011223003769200010001</p>
+      <a href="asset/dokumen/Sertifikat AKD.pdf" target="_blank" rel="noopener noreferrer" class="inline-block bg-blue-700 text-white font-bold py-1 px-3 rounded-md hover:bg-blue-800 transition-colors text-xs">
+        Lihat Dokumen
+      </a>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<!-- footer -->
+<!-- footer -->
+<footer id="footer" class="bg-gradient-to-r from-blue-50 to-blue-100">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    
+    <!-- Layout Grid Responsif -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+      
+      <!-- Kolom 1: Logo dan Deskripsi -->
+      <div class="sm:col-span-2 lg:col-span-1">
+        <div class="flex items-start gap-3 mb-4">
+          <div class="flex-shrink-0">
+            <img src="asset/logo.png" alt="Rakha Nusantara Medika Logo" class="h-8 w-8">
+          </div>
+          <div>
+            <h2 class="font-bold text-blue-800 text-sm sm:text-base leading-tight">PT RAKHA NUSANTARA MEDIKA</h2>
+          </div>
+        </div>
+        <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+          Menjadi perusahaan alat kesehatan yang terpercaya di seluruh nusantara.
+        </p>
+      </div>
+
+      <!-- Kolom 2: Tautan Cepat -->
+      <div class="sm:col-span-1 lg:col-span-1">
+        <h3 class="font-bold text-blue-800 text-sm sm:text-base mb-3">Tautan Cepat</h3>
+        <ul class="space-y-1.5 text-xs sm:text-sm">
+          <li><a href="#about" class="text-gray-600 hover:text-blue-800 transition-colors">Tentang Kami</a></li>
+          <li><a href="#product" class="text-gray-600 hover:text-blue-800 transition-colors">Produk</a></li>
+          <li><a href="#" class="text-gray-600 hover:text-blue-800 transition-colors">Mitra</a></li>
+          <li><a href="#certificate" class="text-gray-600 hover:text-blue-800 transition-colors">Sertifikasi</a></li>
+          <li><a href="#location" class="text-gray-600 hover:text-blue-800 transition-colors">Lokasi</a></li>
+        </ul>
+      </div>
+
+      <!-- Kolom 3: Kontak -->
+      <div class="sm:col-span-1 lg:col-span-1">
+        <h3 class="font-bold text-blue-800 text-sm sm:text-base mb-3">Hubungi Kami</h3>
+        <div class="space-y-2 text-xs sm:text-sm">
+          <div class="flex items-start space-x-2">
+            <svg class="w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.02.74-.25 1.02l-2.2 2.2z"></path>
+            </svg>
+            <a href="tel:+622512005021" class="text-gray-600 hover:text-blue-800 transition-colors break-all">(0251) - 2005021</a>
+          </div>
+          <div class="flex items-start space-x-2">
+            <svg class="w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"></path>
+            </svg>
+            <a href="mailto:rakha11medika@gmail.com" class="text-gray-600 hover:text-blue-800 transition-colors break-all">rakha11medika@gmail.com</a>
+          </div>
+          <div class="flex items-start space-x-2">
+            <svg class="w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.894 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.886-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01s-.521.074-.792.372c-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"></path>
+            </svg>
+            <a href="https://wa.me/628119722381" target="_blank" class="text-gray-600 hover:text-blue-800 transition-colors break-all">+62 811-9722-381</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kolom 4: Follow Us -->
+      <div class="sm:col-span-2 lg:col-span-1">
+        <h3 class="font-bold text-blue-800 text-sm sm:text-base mb-3">Follow Us</h3>
+        <div class="flex space-x-4">
+          <a href="#" target="_blank" class="flex items-center space-x-2 text-gray-600 hover:text-blue-800 transition-colors">
+            <svg class="w-5 h-5" stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+            </svg>
+            <span class="text-xs sm:text-sm">Instagram</span>
+          </a>
+          <a href="#" target="_blank" class="flex items-center space-x-2 text-gray-600 hover:text-blue-800 transition-colors">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+            </svg>
+            <span class="text-xs sm:text-sm">LinkedIn</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Copyright Section -->
+  <div class="bg-blue-800 text-white py-3 relative">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="text-xs sm:text-sm">
+        Hak cipta © 2025 PT RAKHA NUSANTARA MEDIKA. Seluruh hak cipta dilindungi undang-undang.
+      </p>
+    </div>
+    
+    <!-- Back to Top Button -->
+    <a href="#" class="absolute left-4 sm:left-8 bottom-2 bg-gray-800 text-white p-2 rounded-md hover:bg-gray-700 transition-colors">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path>
+      </svg>
+    </a>
+  </div>
+</footer>
+
+<script>
+    // Pastikan skrip berjalan setelah semua elemen HTML dimuat
+    document.addEventListener('DOMContentLoaded', function () {
+        
+        // --- KODE LAMA ANDA UNTUK MENU MOBILE (Tetap dipertahankan) ---
+        const menuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuButton.addEventListener('click', function () {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // --- KODE BARU UNTUK DROPDOWN PRODUK (Tambahkan ini) ---
+        const dropdownButton = document.getElementById('product-dropdown-button');
+        const dropdownMenu = document.getElementById('product-dropdown-menu');
+
+        // Saat tombol produk diklik
+        dropdownButton.addEventListener('click', function (event) {
+            // Hentikan event agar tidak langsung hilang jika ada event lain
+            event.stopPropagation(); 
+            // Tampilkan atau sembunyikan menu dropdown
+            dropdownMenu.classList.toggle('hidden');
+        });
+
+        // Sembunyikan dropdown jika klik di mana saja di luar menu
+        window.addEventListener('click', function (event) {
+            if (!dropdownMenu.contains(event.target) && !dropdownButton.contains(event.target)) {
+                dropdownMenu.classList.add('hidden');
+            }
+        });
+
+        // --- KODE BARU UNTUK DROPDOWN PRODUK DI MENU MOBILE ---
+        const mobileProductDropdownBtn = document.getElementById('mobile-product-dropdown-btn');
+        const mobileProductDropdownMenu = document.getElementById('mobile-product-dropdown-menu');
+
+        // Saat tombol dropdown produk di menu mobile diklik
+        mobileProductDropdownBtn.addEventListener('click', function (event) {
+            // Hentikan event agar tidak langsung hilang jika ada event lain
+            event.stopPropagation();
+            // Tampilkan atau sembunyikan menu dropdown produk
+            mobileProductDropdownMenu.classList.toggle('hidden');
+        });
+
+        // Sembunyikan dropdown produk di menu mobile jika klik di mana saja di luar menu
+        window.addEventListener('click', function (event) {
+            if (!mobileProductDropdownMenu.contains(event.target) && !mobileProductDropdownBtn.contains(event.target)) {
+                mobileProductDropdownMenu.classList.add('hidden');
+            }
+        });
+
+    });
+</script>
+</body>
+</html>
